@@ -1,0 +1,2 @@
+-- Stripe has been removed from this project.
+-- This migration file is intentionally left empty.
