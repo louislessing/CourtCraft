@@ -1,5 +1,7 @@
 /**
- * Image Hosts Configuration (add your image hosts here)
+ * Image Hosts Configuration - CommonJS re-export for compatibility
+ * This file exists alongside image-hosts.config.mjs to satisfy any
+ * cached build references to the .js extension.
  */
 
 export const imageHosts = [
