@@ -1,0 +1,166 @@
+SKELETON ARGUMENT
+=================
+
+Case Reference: [INSERT CASE NUMBER]
+Court: [INSERT COURT NAME]
+Hearing Date: [INSERT DATE]
+Hearing Type: [INSERT HEARING TYPE, e.g. Final Hearing / Dispute Resolution Appointment]
+Time Estimate: [INSERT TIME ESTIMATE FOR HEARING]
+
+IN THE FAMILY COURT AT [COURT LOCATION]
+
+BETWEEN:
+
+                              [APPLICANT FULL NAME]
+                                                              Applicant
+
+                                    — and —
+
+                             [RESPONDENT FULL NAME]
+                                                             Respondent
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SKELETON ARGUMENT ON BEHALF OF THE [APPLICANT / RESPONDENT]
+
+Prepared by: [YOUR FULL NAME] (Litigant in Person)
+Date: [DATE]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+A. INTRODUCTION
+
+A1. I am the [Applicant / Respondent] in these proceedings. I am a litigant in person.
+
+A2. This skeleton argument is prepared for the [type of hearing] listed on [date].
+
+A3. The purpose of this hearing is [briefly describe the purpose, e.g. to determine the final arrangements for the children / to determine the financial remedy / to hear the parties' evidence at a fact-finding hearing].
+
+A4. I ask the court to [briefly state the outcome you are seeking].
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+B. BACKGROUND
+
+B1. [Provide a brief factual background — 3 to 5 sentences. Include the key facts the court needs to understand the context of the hearing.]
+
+B2. [Continue with any additional relevant background.]
+
+B3. [Include a brief summary of the procedural history — what hearings have taken place, what orders have been made, what reports have been filed.]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+C. THE ISSUES
+
+C1. The issues before the court at this hearing are:
+
+   (i)   [Issue 1 — e.g. Where the children should live]
+   (ii)  [Issue 2 — e.g. The amount of time the children should spend with each parent]
+   (iii) [Issue 3 — e.g. Whether a specific issue order is required]
+   (iv)  [Issue 4 — if applicable]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+D. THE LAW
+
+D1. The applicable legal framework is as follows:
+
+   (i)  The paramount consideration is the welfare of the children: s.1(1)
+        Children Act 1989.
+
+   (ii) In determining what is in the children's best interests, the court
+        must have regard to the welfare checklist: s.1(3) Children Act 1989.
+        The relevant factors are:
+        (a) The ascertainable wishes and feelings of the children
+        (b) The children's physical, emotional and educational needs
+        (c) The likely effect of any change in circumstances
+        (d) The children's age, sex, background and relevant characteristics
+        (e) Any harm the children have suffered or are at risk of suffering
+        (f) The capability of each parent to meet the children's needs
+        (g) The range of powers available to the court
+
+   (iii) The court should not make an order unless it considers that doing so
+         would be better for the child than making no order: s.1(5) Children
+         Act 1989 (the "no order" principle).
+
+   [Add any other relevant legal principles, case law, or practice directions
+    applicable to your case. For example:]
+
+   (iv) [If domestic abuse is relevant]: The court must follow Practice
+        Direction 12J when considering allegations of domestic abuse and
+        coercive control.
+
+   (v)  [If a fact-finding hearing]: The standard of proof is the balance of
+        probabilities: Re B (Children) [2008] UKHL 35.
+
+   (vi) [Any other relevant authority — cite as: Case Name [Year] Court Reference]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+E. MY SUBMISSIONS
+
+E1. [Issue 1]
+
+[Set out your argument on Issue 1. Structure as follows:
+ - State your position
+ - Refer to the evidence that supports your position (e.g. "As set out in my
+   witness statement at paragraph [X]..." or "As shown in the document at
+   Tab [X] of the bundle...")
+ - Apply the relevant law to the facts
+ - Explain why the order you seek is in the children's best interests]
+
+E2. [Issue 2]
+
+[Continue for each issue. Use lettered sub-paragraphs if needed:
+ (a) [Sub-point]
+ (b) [Sub-point]]
+
+E3. [Issue 3]
+
+[Continue as needed.]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+F. ORDERS SOUGHT
+
+F1. I respectfully ask the court to make the following orders:
+
+   (i)   [Order 1 — be specific, e.g. "A Child Arrangements Order that [Child A]
+          shall live with the Applicant"]
+   (ii)  [Order 2 — e.g. "A Child Arrangements Order that [Child A] shall spend
+          time with the Respondent as follows: [specify]"]
+   (iii) [Order 3 — if applicable]
+   (iv)  [Costs — if applicable, e.g. "No order as to costs" or "The Respondent
+          pay the Applicant's costs of this hearing"]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+G. READING LIST (if applicable)
+
+The following documents are referred to in this skeleton argument:
+
+  • [Document 1 — e.g. Witness Statement of [Name], dated [date], at Tab [X]]
+  • [Document 2 — e.g. CAFCASS Section 7 Report, dated [date], at Tab [X]]
+  • [Document 3 — e.g. [Case name] [citation]]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[YOUR FULL NAME]
+Litigant in Person
+[DATE]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+NOTES FOR COMPLETION
+--------------------
+• A skeleton argument is a concise summary of your legal arguments.
+• It is NOT a witness statement — do not include new evidence here.
+• Keep it to 2–4 pages. Judges read many documents — be concise.
+• Use lettered sections (A, B, C...) and numbered paragraphs within each section.
+• Refer to evidence by tab reference in the bundle, not by quoting it at length.
+• File and serve at least 2 clear days before the hearing (or as directed).
+• Under PD27A, a skeleton argument is required for most substantive hearings.
+• Bring 3 copies to court: one for the judge, one for the other party, one for yourself.
+
+This template was prepared by CourtCraft Advocate (courtcraftadvocate.com).
+It is provided for guidance only and does not constitute legal advice.

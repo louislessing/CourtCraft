@@ -1,0 +1,111 @@
+EVIDENCE BUNDLE INDEX
+=====================
+
+Case Reference: [INSERT CASE NUMBER]
+Court: [INSERT COURT NAME]
+Hearing Date: [INSERT DATE]
+Hearing Type: [INSERT HEARING TYPE]
+
+Applicant: [FULL NAME]
+Respondent: [FULL NAME]
+
+Bundle Prepared by: [YOUR FULL NAME] (Litigant in Person)
+Date Prepared: [DATE]
+Total Pages in Bundle: [INSERT TOTAL PAGE COUNT]
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+NOTE: This bundle has been prepared in accordance with Practice Direction 27A
+of the Family Procedure Rules 2010.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SECTION A — COURT DOCUMENTS AND ORDERS
+
+TAB | DOCUMENT DESCRIPTION                              | DATE         | PAGES
+────┼───────────────────────────────────────────────────┼──────────────┼───────
+A1  | Application Form [e.g. C100 / Form A / FL401]     | [DD/MM/YYYY] | [X–X]
+A2  | Response Form [e.g. C7 / C1A]                     | [DD/MM/YYYY] | [X–X]
+A3  | [Any previous court order — describe briefly]     | [DD/MM/YYYY] | [X–X]
+A4  | [Any interim order]                               | [DD/MM/YYYY] | [X–X]
+A5  | [Case management order / directions order]        | [DD/MM/YYYY] | [X–X]
+────┴───────────────────────────────────────────────────┴──────────────┴───────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SECTION B — STATEMENTS AND POSITION PAPERS
+
+TAB | DOCUMENT DESCRIPTION                              | DATE         | PAGES
+────┼───────────────────────────────────────────────────┼──────────────┼───────
+B1  | Witness Statement of [YOUR NAME]                  | [DD/MM/YYYY] | [X–X]
+B2  | Witness Statement of [OTHER PARTY NAME]           | [DD/MM/YYYY] | [X–X]
+B3  | Position Statement of [YOUR NAME]                 | [DD/MM/YYYY] | [X–X]
+B4  | Position Statement of [OTHER PARTY NAME]          | [DD/MM/YYYY] | [X–X]
+B5  | Chronology of Events                              | [DD/MM/YYYY] | [X–X]
+────┴───────────────────────────────────────────────────┴──────────────┴───────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SECTION C — REPORTS AND EXPERT EVIDENCE
+
+TAB | DOCUMENT DESCRIPTION                              | DATE         | PAGES
+────┼───────────────────────────────────────────────────┼──────────────┼───────
+C1  | CAFCASS Safeguarding Letter                       | [DD/MM/YYYY] | [X–X]
+C2  | CAFCASS Section 7 Report                          | [DD/MM/YYYY] | [X–X]
+C3  | [Any other expert report — describe]              | [DD/MM/YYYY] | [X–X]
+C4  | [Social Services / Local Authority report]        | [DD/MM/YYYY] | [X–X]
+────┴───────────────────────────────────────────────────┴──────────────┴───────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SECTION D — CORRESPONDENCE
+
+TAB | DOCUMENT DESCRIPTION                              | DATE         | PAGES
+────┼───────────────────────────────────────────────────┼──────────────┼───────
+D1  | [Letter / email — describe briefly]               | [DD/MM/YYYY] | [X–X]
+D2  | [Letter / email — describe briefly]               | [DD/MM/YYYY] | [X–X]
+D3  | [Text messages / WhatsApp — describe]             | [DD/MM/YYYY] | [X–X]
+D4  | [Letter before action]                            | [DD/MM/YYYY] | [X–X]
+────┴───────────────────────────────────────────────────┴──────────────┴───────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SECTION E — SUPPORTING DOCUMENTS AND EXHIBITS
+
+TAB | DOCUMENT DESCRIPTION                              | DATE         | PAGES
+────┼───────────────────────────────────────────────────┼──────────────┼───────
+E1  | [Photographs — describe]                          | [DD/MM/YYYY] | [X–X]
+E2  | [Medical records / GP letter — describe]          | [DD/MM/YYYY] | [X–X]
+E3  | [School records / teacher letter — describe]      | [DD/MM/YYYY] | [X–X]
+E4  | [Police disclosure / crime reference — describe]  | [DD/MM/YYYY] | [X–X]
+E5  | [Financial documents — describe]                  | [DD/MM/YYYY] | [X–X]
+E6  | [Any other supporting document — describe]        | [DD/MM/YYYY] | [X–X]
+────┴───────────────────────────────────────────────────┴──────────────┴───────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SECTION F — LEGAL AUTHORITIES (if applicable)
+
+TAB | DOCUMENT DESCRIPTION                              | CITATION
+────┼───────────────────────────────────────────────────┼──────────────────────
+F1  | [Case name — describe relevance]                  | [Citation]
+F2  | [Statute / Practice Direction — describe]         | [Reference]
+────┴───────────────────────────────────────────────────┴──────────────────────
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+NOTES FOR COMPLETION
+--------------------
+• Number every page in the bundle consecutively (bottom right corner).
+• Use dividers or clearly marked tabs between sections.
+• Only include documents that are relevant to the issues at the hearing.
+• Do not include duplicates — if a document appears in one section, do not repeat it.
+• Under PD27A, the bundle must be agreed between the parties where possible.
+• The bundle should be lodged with the court at least 2 days before the hearing
+  (or as directed). Check local court requirements.
+• Bring 3 copies to court: one for the judge, one for the other party, one for yourself.
+• For hearings lasting more than half a day, a bundle is usually required.
+• For short hearings, a paginated bundle may not be required — check with the court.
+
+This template was prepared by CourtCraft Advocate (courtcraftadvocate.com).
+It is provided for guidance only and does not constitute legal advice.
